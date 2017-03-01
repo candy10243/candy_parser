@@ -93,7 +93,7 @@ For someone who might be interested in parsing the text surrounding
 a citation, the library also provides that functionality.
 You can use `parse_pubmed_paragraph` to parse text and reference PMIDs.
 This function will return a list of dictionaries, where each entry will have
-following keys
+following keys:
 
 - `pmid`: Pubmed ID
 - `pmc`: Pubmed Central ID
@@ -101,6 +101,10 @@ following keys
 - `reference_ids`: list of reference code within that paragraph.
 This IDs can merge with output from `parse_pubmed_references`.
 - `section`: section of paragraph (e.g. Background, Discussion, Appendix, etc.)
+
+```python
+dicts_out = pp.parse_pubmed_paragraph('data/6605965a.nxml', all_paragraph=False)
+```
 
 #### Parse Pubmed OA Table [WIP]
 
@@ -223,6 +227,12 @@ it will return `None`.
 
 
 ## Install package
+
+Clone the repository
+
+```bash
+$ git clone https://github.com/titipata/pubmed_parser
+```
 
 Install all dependencies
 
